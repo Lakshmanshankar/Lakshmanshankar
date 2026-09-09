@@ -1,68 +1,56 @@
-# Hi there 👋 I'm Lakshman
+# Hi, I'm Lakshman
 
 Software Engineer with **2.5 years of experience** building analytics platforms, developer tooling, and modern web applications.
 
-I'm currently an **Associate Software Engineer at Bounteous x Accolite**, where I build enterprise analytics infrastructure, design semantic data models with Cube, optimize PostgreSQL queries, and develop permission-aware analytics systems.
+Currently an **Associate Software Engineer at Bounteous x Accolite**, working on enterprise analytics infrastructure, semantic data modeling with Cube, PostgreSQL optimization, and permission-aware analytics systems.
 
-Outside of work, I'm building **PageWrite**, a headless content authoring platform powered by **Lexical**, **MDX**, and **Astro**, and contributing to open source whenever I can.
+Outside of work, I build **PageWrite**, a headless content authoring platform powered by Lexical, MDX, and Astro, and contribute to open source.
 
-## 🔭 What I'm Working On
+## What I'm Working On
 
-* 📊 Enterprise analytics infrastructure
-* 📝 PageWrite — Headless CMS & Astro publishing SDK
-* ⚡ PostgreSQL query optimization & indexing
-* 🌐 Open-source developer tooling
+* Enterprise analytics infrastructure
+* PageWrite — Headless CMS & Astro publishing SDK
+* PostgreSQL query optimization and indexing
+* Open-source developer tooling
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 📝 PageWrite
+### PageWrite
 
-A headless content authoring platform featuring:
+Headless content authoring platform with:
 
 * Lexical-based rich text editor
 * Deterministic MDX content pipeline
 * Astro publishing SDK
-* Companion CLI for content synchronization
-* Checkout https://pagewrite.cc or https://docs.pagewrite.cc
+* CLI for content synchronization
 
-### 🎨 Excalidraw Cloud
+[pagewrite.cc](https://pagewrite.cc) · [docs.pagewrite.cc](https://docs.pagewrite.cc)
 
-A cloud backend for Excalidraw built with Express, Supabase, Auth.js, and Drizzle ORM.
+### Excalidraw Cloud
 
-### 🌐 Bullet.so
+Cloud backend for Excalidraw built with Express, Supabase, Auth.js, and Drizzle ORM.
 
-Contributed production features including Notion 2.0 Formula support, memberships, theme customization, image optimization, and rendering improvements for a Notion-powered website builder.
+### Bullet.so
 
-## 🛠️ Tech Stack
+Contributed production features including Notion 2.0 Formula support, memberships, theme customization, image optimization, and rendering improvements.
 
-**Languages**
+## Tech Stack
 
-TypeScript • Go • Python • Ruby
+**Languages:** TypeScript · Rust · Python · Ruby
 
-**Frontend**
+**Frontend:** React · Next.js · Astro · Lexical
 
-React • Next.js • Astro • Lexical
+**Backend:** Node.js · Ruby on Rails
 
-**Backend**
+**Data & Infrastructure:** PostgreSQL · Kafka · Cube · Firebase · Docker · Linux
 
-Node.js • Ruby on Rails 
+## Interests
 
-**Data & Infrastructure**
+Distributed Systems · Database Internals · Analytics Infrastructure · Query Optimization · Developer Tooling · Abstract Syntax Trees
 
-PostgreSQL • Kafka • Cube • Firebase • Docker • Linux
+## Connect
 
-## 🌱 Interests
-
-* Distributed Systems
-* Database Internals
-* Analytics Infrastructure
-* Query Optimization
-* Developer Tooling
-* Abstract Syntax Tree
-
-## 📫 Connect
-
-* GitHub: https://github.com/Lakshmanshankar
-* LinkedIn: https://linkedin.com/in/Lakshmanshankar
-* Medium: https://medium.com/@lakshmanashankrc
-* LeetCode: https://leetcode.com/lakshmanashankrc
+* [GitHub](https://github.com/Lakshmanshankar)
+* [LinkedIn](https://linkedin.com/in/Lakshmanshankar)
+* [Medium](https://medium.com/@lakshmanashankrc)
+* [LeetCode](https://leetcode.com/lakshmanashankrc)
