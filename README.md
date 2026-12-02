@@ -23,25 +23,50 @@ Outside work, I build **PageWrite**, the tool I use to organise my life, and I c
 
 ## Featured Projects
 
-| Project | Description | Stack | Links |
-|---------|-------------|-------|-------|
-| **PageWrite** | Headless content authoring platform with a Lexical-based editor, deterministic MDX pipeline, Astro publishing SDK, and a CLI for content sync | Lexical, MDX, Astro | [Site](https://pagewrite.cc) · [Docs](https://docs.pagewrite.cc) |
-| **Excalidraw Cloud** | Cloud backend for Excalidraw | Express, Supabase, Auth.js, Drizzle ORM | |
-| **Bullet.so** | Contributed Notion 2.0 Formula support, memberships, theme customization, image optimization, and rendering improvements | | |
+### PageWrite
+- Headless content authoring platform, and the tool I use to organise my life
+- Lexical-based rich text editor
+- Deterministic MDX content pipeline
+- Astro publishing SDK and a CLI for content sync
+- [pagewrite.cc](https://pagewrite.cc) · [docs.pagewrite.cc](https://docs.pagewrite.cc)
+
+### Excalidraw Cloud
+- Cloud backend for Excalidraw
+- Built with Express, Supabase, Auth.js, and Drizzle ORM
+
+### Bullet.so
+- Contributed Notion 2.0 Formula support
+- Built memberships and theme customization
+- Worked on image optimization and rendering improvements
 
 ---
 
 ## Tech Stack
 
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | TypeScript · Rust · Python · Ruby |
-| **Data Platforms** | Databricks · dbt · Snowflake · PostgreSQL · Cube · Kafka |
-| **Frontend** | React · Next.js · Astro · Lexical |
-| **Backend** | Node.js · Ruby on Rails |
-| **Infrastructure** | Docker · Kubernetes · Firebase |
+<p align="left">
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" width="48" height="48" alt="TypeScript" title="TypeScript" />&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/DEA584" width="48" height="48" alt="Rust" title="Rust" />&nbsp;
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python" title="Python" />&nbsp;
+  <img src="https://cdn.simpleicons.org/ruby/CC342D" width="48" height="48" alt="Ruby" title="Ruby" />&nbsp;
 
----
+
+ <img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks" title="Databricks" />&nbsp;
+  <img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="48" height="48" alt="Snowflake" title="Snowflake" />&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="https://cdn.simpleicons.org/apachekafka/8B949E" width="48" height="48" alt="Kafka" title="Kafka" />&nbsp;
+     <img src="https://cdn.simpleicons.org/docker/2496ED" width="48" height="48" alt="Docker" title="Docker" />&nbsp;
+  <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="48" height="48" alt="Kubernetes" title="Kubernetes" />&nbsp;
+  <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="48" height="48" alt="Firebase" title="Firebase" />
+
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="48" height="48" alt="React" title="React" />&nbsp;
+  <img src="https://cdn.simpleicons.org/nextdotjs/8B949E" width="48" height="48" alt="Next.js" title="Next.js" />&nbsp;
+  <img src="https://cdn.simpleicons.org/astro/BC52EE" width="48" height="48" alt="Astro" title="Astro" />&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="48" height="48" alt="Node.js" title="Node.js" />&nbsp;
+  <img src="https://cdn.simpleicons.org/rubyonrails/D30001" width="48" height="48" alt="Rails" title="Rails" />&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" width="48" height="48" alt="Docker" title="Docker" />&nbsp;
+</p>
+
+----
 
 ## Interests
 
@@ -55,9 +80,7 @@ Outside work, I build **PageWrite**, the tool I use to organise my life, and I c
 
 ## Connect
 
-| Platform | Link |
-|----------|------|
-| GitHub | [Lakshmanshankar](https://github.com/Lakshmanshankar) |
-| LinkedIn | [Lakshmanshankar](https://linkedin.com/in/Lakshmanshankar) |
-| Medium | [@lakshmanashankrc](https://medium.com/@lakshmanashankrc) |
-| LeetCode | [lakshmanashankrc](https://leetcode.com/lakshmanashankrc) |
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lakshmanshankar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Lakshmanshankar)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@lakshmanashankrc)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/lakshmanashankrc)
