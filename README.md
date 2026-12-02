@@ -1,6 +1,6 @@
 # Hi, I'm Lakshman
 
-Software Engineer with **2.5 years of experience** building analytics platforms, developer tooling, and modern web applications.
+Software Engineer with **3 years of experience** building analytics platforms, developer tooling, and modern web applications.
 
 Currently an **Software Engineer at Bounteous x Accolite**, working on enterprise analytics infrastructure, semantic data modeling with Cube, PostgreSQL optimization, and permission-aware analytics systems.
 
@@ -44,7 +44,7 @@ Contributed production features including Notion 2.0 Formula support, membership
 
 **Backend:** Node.js · Ruby on Rails
 
-**Data & Infrastructure:** PostgreSQL · Kafka · Cube · Firebase · Docker · Linux
+**Data & Infrastructure:** Databricks, dbt, snowflake, PostgreSQL · Kafka · Cube · Firebase · Docker · K8s
 
 ## Interests
 
