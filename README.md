@@ -39,6 +39,14 @@ Outside work, I build **PageWrite**, the tool I use to organise my life, and I c
 - Built memberships and theme customization
 - Worked on image optimization and rendering improvements
 
+## My Journey
+
+| Period | Role | Company |
+|--------|------|---------|
+| Aug 2025 - Present | **Software Engineer** | Bounteous x Accolite |
+| Jun 2024 - Aug 2025 | **Software Engineer** | CodeVantage |
+| Dec 2023 - Jun 2024 | **Software Engineer Intern** | CodeVantage |
+| Aug 2022 - Oct 2022 | **Cloud Trainee Intern** | Avasoft |
 ---
 
 ## Tech Stack
